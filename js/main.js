@@ -235,7 +235,7 @@ function renderProjects() {
 // ============================================
 function initTheme() {
     const toggle = document.getElementById('themeToggle');
-    const savedTheme = localStorage.getItem('blog-theme') || 'light';
+    const savedTheme = localStorage.getItem('blog-theme') || 'dark';
     document.documentElement.setAttribute('data-theme', savedTheme);
 
     toggle.addEventListener('click', () => {

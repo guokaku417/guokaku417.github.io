@@ -4,6 +4,30 @@
 
 /* --- CSS 变量 / 主题 --- */
 :root {
+    /* 暗色主题（默认，无 data-theme 属性时即生效，避免加载瞬间白闪） */
+    --bg-primary: #0f0f23;
+    --bg-secondary: #1a1a2e;
+    --bg-card: #16213e;
+    --bg-code: #1a1a2e;
+    --text-primary: #e4e4f0;
+    --text-secondary: #a0a0c0;
+    --text-muted: #6c6c8a;
+    --accent: #7c73ff;
+    --accent-hover: #6c63ff;
+    --accent-light: rgba(124, 115, 255, 0.15);
+    --border: #2a2a4a;
+    --shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    --shadow-hover: 0 8px 30px rgba(0, 0, 0, 0.4);
+    --gradient-1: linear-gradient(135deg, #6c63ff, #e040fb);
+    --gradient-2: linear-gradient(135deg, #667eea, #764ba2);
+    --nav-bg: rgba(15, 15, 35, 0.9);
+    --code-block-bg: #0a0a1a;
+    --syntax-keyword: #c792ea;
+    --syntax-function: #82aaff;
+    --syntax-comment: #546e7a;
+}
+
+[data-theme="light"] {
     /* 亮色主题 */
     --bg-primary: #ffffff;
     --bg-secondary: #f8f9fa;
@@ -22,27 +46,6 @@
     --gradient-2: linear-gradient(135deg, #667eea, #764ba2);
     --nav-bg: rgba(255, 255, 255, 0.85);
     --code-block-bg: #1e1e2e;
-    --syntax-keyword: #c792ea;
-    --syntax-function: #82aaff;
-    --syntax-comment: #546e7a;
-}
-
-[data-theme="dark"] {
-    --bg-primary: #0f0f23;
-    --bg-secondary: #1a1a2e;
-    --bg-card: #16213e;
-    --bg-code: #1a1a2e;
-    --text-primary: #e4e4f0;
-    --text-secondary: #a0a0c0;
-    --text-muted: #6c6c8a;
-    --accent: #7c73ff;
-    --accent-hover: #6c63ff;
-    --accent-light: rgba(124, 115, 255, 0.15);
-    --border: #2a2a4a;
-    --shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
-    --shadow-hover: 0 8px 30px rgba(0, 0, 0, 0.4);
-    --nav-bg: rgba(15, 15, 35, 0.9);
-    --code-block-bg: #0a0a1a;
     --syntax-keyword: #c792ea;
     --syntax-function: #82aaff;
     --syntax-comment: #546e7a;
@@ -192,10 +195,11 @@ pre code {
     height: 20px;
 }
 
+/* 默认（暗色）显示太阳图标；显式亮色时切换为月亮 */
+.moon-icon { display: none; }
+.sun-icon { display: block; }
 [data-theme="light"] .moon-icon { display: block; }
 [data-theme="light"] .sun-icon { display: none; }
-[data-theme="dark"] .moon-icon { display: none; }
-[data-theme="dark"] .sun-icon { display: block; }
 
 /* --- 汉堡菜单 --- */
 .hamburger {
