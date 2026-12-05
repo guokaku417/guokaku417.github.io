@@ -1,0 +1,10 @@
+# 内部 AI 工作记录（不公开）
+.workbuddy/
+
+# 系统 / 编辑器垃圾文件
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.vscode/
+.idea/
